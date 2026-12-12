@@ -15,7 +15,7 @@ require (
 	github.com/bakhod1r/devicex v0.2.1 // indirect
 	github.com/bakhod1r/emailx v0.4.0 // indirect
 	github.com/bakhod1r/phonex v0.1.0 // indirect
-	github.com/klauspost/compress v1.19.1 // indirect
+	github.com/klauspost/compress v1.20.2 // indirect
 	github.com/parquet-go/bitpack v1.0.0 // indirect
 	github.com/parquet-go/jsonlite v1.0.0 // indirect
 	github.com/pierrec/lz4/v4 v4.1.21 // indirect
