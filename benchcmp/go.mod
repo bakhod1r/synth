@@ -15,6 +15,6 @@ require (
 	github.com/bakhod1r/emailx v0.4.0 // indirect
 	github.com/bakhod1r/phonex v0.1.0 // indirect
 	github.com/google/uuid v1.6.0 // indirect
-	golang.org/x/text v0.29.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
